@@ -10,7 +10,8 @@ where w is a vector of classifier parameters, F1 and F2 are matrices Φ_e and Φ
 ### sigmoid(x)
 a numerically stable sigmoid function, where x is any vector. Returns σ(x).
 
-calc_metrics(targets_scores, imposter_scores) Calculating classification quality metrics, returns FRR, FAR, and EER. Takes as input vectors containing similarity scores obtained by the classifier, where targets_scores includes those for which y = +1, and imposter_scores, respectively, for y = -1.
+### calc_metrics(targets_scores, imposter_scores)
+Calculating classification quality metrics, returns FRR, FAR, and EER. Takes as input vectors containing similarity scores obtained by the classifier, where targets_scores includes those for which y = +1, and imposter_scores, respectively, for y = -1.
 
 ### risk_logistic (w, F, Y, lmb)
 implementation of formulas (2), (3), (4) and (5)
