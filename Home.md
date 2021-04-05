@@ -1,9 +1,19 @@
+# PLDA_speaker_verification
+
+This project is comparation of hinge loss function and the logical loss function in task of speaker verification.
+
+## Article
+It is mainly based on this [article](http://www.fit.vutbr.cz/research/groups/speech/publi/2011/cumani_icassp2011_4852.pdf).
+
+## Function description
 ### score (w, F1, F2)
 Implementation of the formula (1)
 
 <img src="https://render.githubusercontent.com/render/math?math=S=2 \Phi _e^T  \Lambda  \Phi _t %2B ((\Phi _e^T  \Gamma )  \circ \Phi _e^T)11^T %2B 11^T(\Phi _t \circ (\Gamma\Phi _t)) %2B \Phi _e^Tc1^T %2B 1c^T \Phi _t %2B k11^T"/> &nbsp;&nbsp;&nbsp;&nbsp; (1)
 
 <img src="https://render.githubusercontent.com/render/math?math=\circ"/> denotes the Hadamard product
+
+1 denotes vector of ones
 
 where w is a vector of classifier parameters, F1 and F2 are matrices Φ_e and Φ_t containing sets of i-vectors, returns a matrix of similarity estimates between Φ_e and Φ_t by columns.
 
@@ -16,10 +26,10 @@ Calculating classification quality metrics, returns FRR, FAR, and EER. Takes as 
 ### risk_logistic (w, F, Y, lmb)
 implementation of formulas (2), (3), (4) and (5)
 
-<img src="https://render.githubusercontent.com/render/math?math=E(w)= \sum_a^b  \alpha_n E_L_R (y_n s_n) +  \lambda /2  \| w \| ^2"/>, 
+<img src="https://render.githubusercontent.com/render/math?math=E(w)= \sum_{n=1}^N  \alpha_n E_{LR} (y_n s_n) %2B  \frac{\lambda}{2}  \| w \| ^2"/>, 
  &nbsp;&nbsp;&nbsp;&nbsp; (2)
 
-<img src="https://render.githubusercontent.com/render/math?math=E_L_R(ys)= log(1 %2B exp(-ys))"/>, &nbsp;&nbsp;&nbsp;&nbsp; (3)
+<img src="https://render.githubusercontent.com/render/math?math=E_{LR}(ys)= log(1 %2B exp(-ys))"/>, &nbsp;&nbsp;&nbsp;&nbsp; (3)
 
 <img src="https://render.githubusercontent.com/render/math?math=\frac{\partial E(y_ns_n)}{\partial s_n} = -y \sigma (-ys)"/>, &nbsp;&nbsp;&nbsp;&nbsp; (4)
 
@@ -30,7 +40,7 @@ where w is the vector of the classifier parameters, F is the matrix Φ containin
 ### risk_hinge (w, F, Y, lmb)
 Implementation of formulas (2), (6), (7) and (5)
 
-<img src="https://render.githubusercontent.com/render/math?math=E_L_R(ys) = max(0, 1- ys)"/> &nbsp;&nbsp;&nbsp;&nbsp; (6)
+<img src="https://render.githubusercontent.com/render/math?math=E_{LR}(ys) = max(0, 1- ys)"/> &nbsp;&nbsp;&nbsp;&nbsp; (6)
 
 <img src="https://render.githubusercontent.com/render/math?math=\frac{\partial E(y_ns_n)}{\partial s_n} = \begin{cases}0 ,ys  \geq  1\\-y, otherwise \end{cases}"/> &nbsp;&nbsp;&nbsp;&nbsp; (7)
 
