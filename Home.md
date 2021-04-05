@@ -3,6 +3,8 @@ Implementation of the formula (1)
 
 <img src="http://www.sciweavers.org/tex2img.php?eq=S%3D2%20%5CPhi%20_e%5ET%20%20%5CLambda%20%20%5CPhi%20_t%20%2B%20%28%28%5CPhi%20_e%5ET%20%20%5CGamma%20%29%20%20%5Ccirc%20%5CPhi%20_e%5ET%2911%5ET%20%2B%2011%5ET%28%5CPhi%20_t%20%5Ccirc%20%28%5CGamma%5CPhi%20_t%29%29%20%2B%20%5CPhi%20_e%5ETc1%5ET%20%2B%201c%5ET%20%5CPhi%20_t%20%2B%20k11%5ET&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="S=2 \Phi _e^T  \Lambda  \Phi _t + ((\Phi _e^T  \Gamma )  \circ \Phi _e^T)11^T + 11^T(\Phi _t \circ (\Gamma\Phi _t)) + \Phi _e^Tc1^T + 1c^T \Phi _t + k11^T" width="590" height="26" /> &nbsp;&nbsp;&nbsp;&nbsp; (1)
 
+
+
 <img src="http://www.sciweavers.org/tex2img.php?eq=%5Ccirc&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\circ" width="11" height="10" /> denotes the Hadamard product
 
 where w is a vector of classifier parameters, F1 and F2 are matrices Φ_e and Φ_t containing sets of i-vectors, returns a matrix of similarity estimates between Φ_e and Φ_t by columns.
